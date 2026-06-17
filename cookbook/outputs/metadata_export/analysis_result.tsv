@@ -1,0 +1,2 @@
+pipeline_version	run_id	result_id	output_path	summary_stats_json	created_at	updated_at	pipeline_name	id	analysis_date	qc_passed	created_by	updated_by	notes	summary_stats
+2.5.4	RUN-2024-001	AR-2024-001	outputs/nfcore_mag_results	"{""mapped_reads_pct"": 87.3, ""n50"": 45231, ""total_contigs"": 1823, ""completeness_pct"": 92.1}"	2026-06-17 15:45:25.889622		nf-core/mag	1	2024-03-20	True	cookbook_run			{'mapped_reads_pct': 87.3, 'n50': 45231, 'total_contigs': 1823, 'completeness_pct': 92.1}

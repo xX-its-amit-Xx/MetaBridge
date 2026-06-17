@@ -1,0 +1,8 @@
+library_type	library_id	sample_id	library_strategy	library_prep_kit	barcode_sequence	concentration_nm	created_by	updated_by	notes	batch_id	id	library_source	insert_size_bp	quantification_method	prepared_date	created_at	updated_at
+metagenomics_shotgun	LIB-001	SAMP-001	WGS	Nextera XT	ATCACG+CGATGT	4.2	lab_tech_3			CB-001	1	METAGENOMIC	350	Qubit	2024-02-01	2026-06-17 15:45:25.779768	
+amplicon_16s	LIB-002		AMPLICON	NEBNext Ultra II	CGATGT+ATCACG	3.8	lab_tech_3			CB-002	2	METAGENOMIC	250	Qubit	2024-02-01	2026-06-17 15:45:25.795988	
+metagenomics_shotgun	LIB-003		WGS	Nextera XT	TTAGGC+GCCTAA	5.1	lab_tech_3			CB-003	3	METAGENOMIC	350	Qubit	2024-02-04	2026-06-17 15:45:25.807842	
+metagenomics_shotgun	LIB-004		WGS	Nextera XT	TGACCA+TGGTCA	4.5	lab_tech_3			CB-004	4	METAGENOMIC	350	Qubit	2024-02-04	2026-06-17 15:45:25.818987	
+amplicon_16s	LIB-005		AMPLICON	NEBNext Ultra II	ACAGTG+CACTGT	3.9	lab_tech_3			CB-005	5	METAGENOMIC	250	Qubit	2024-02-08	2026-06-17 15:45:25.831083	
+metagenomics_shotgun	LIB-006		WGS	Nextera XT	GCCAAT+ATTGGC	4.8	lab_tech_3			CB-006	6	METAGENOMIC	350	Qubit	2024-02-08	2026-06-17 15:45:25.843146	
+metagenomics_shotgun	LIB-007	SAMP-012	WGS	Nextera XT	CAGATC+GATCTG	4.0	lab_tech_3			CB-009	7	METAGENOMIC	350	Qubit	2024-02-12	2026-06-17 15:45:25.855567	

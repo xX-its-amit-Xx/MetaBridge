@@ -1,0 +1,27 @@
+[Header]
+IEMFileVersion,5
+Date,2024-03-15
+Workflow,GenerateFASTQ
+Application,FASTQ Only
+Instrument Type,NovaSeq 6000
+Assay,TruSeq HT
+Index Adapters,IDT-ILMN TruSeq DNA-RNA UD 96 Indexes
+Description,Skin microbiome metagenomic run
+Chemistry,Amplicon
+
+[Reads]
+151
+151
+
+[Settings]
+Adapter,CTGTCTCTTATACACATCT
+AdapterRead2,CTGTCTCTTATACACATCT
+
+[Data]
+Sample_ID,Sample_Name,index,index2,Description
+LIB-001,SAMP-001_S.epidermidis,ATCACG,CGATGT,Skin forearm metagenomics
+LIB-002,SAMP-002_C.acnes,CGATGT,ATCACG,Skin forearm amplicon 16S
+LIB-003,SAMP-003_S.aureus,TTAGGC,GCCTAA,Skin forearm metagenomics
+LIB-004,SAMP-004_S.epidermidis,TGACCA,TGGTCA,Skin forearm metagenomics
+LIB-005,SAMP-005_C.acnes,ACAGTG,CACTGT,Retroauricular amplicon 16S
+LIB-006,SAMP-006_S.epidermidis,GCCAAT,ATTGGC,Skin forearm metagenomics

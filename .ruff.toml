@@ -1,0 +1,16 @@
+[lint]
+select = ["E", "F", "I", "N", "W", "UP", "B"]
+ignore = [
+  "E501",   # line too long – handled by formatter
+  "B008",   # function calls in argument defaults (common in Typer/FastAPI)
+  "N805",   # first argument of method not named self (false positive with Pydantic)
+  "UP007",  # use X | Y for union types – keep Optional for older mypy compat
+]
+
+[lint.per-file-ignores]
+"tests/*" = ["S101"]  # allow assert in tests
+
+[format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"

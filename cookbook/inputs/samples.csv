@@ -1,0 +1,16 @@
+sample_id,subject_id,collection_date,collection_method,body_site,sample_type,storage_condition,volume_ul,concentration_ng_ul,created_by
+SAMP-001,SUBJ-001,2024-01-15,swab,skin_forearm,metagenomic_dna,-80C,25.0,42.3,lab_tech_2
+SAMP-002,SUBJ-001,2024-01-15,swab,skin_forearm,amplicon,-80C,30.0,38.1,lab_tech_2
+SAMP-003,SUBJ-002,2024-01-18,swab,skin_forearm,metagenomic_dna,-80C,20.0,55.7,lab_tech_2
+SAMP-004,SUBJ-002,2024-01-18,biopsy,skin_forearm,genomic_dna,-80C,15.0,71.2,lab_tech_2
+SAMP-005,SUBJ-003,2024-01-20,swab,skin_retroauricular_crease,metagenomic_dna,-80C,22.0,33.9,lab_tech_2
+SAMP-006,SUBJ-003,2024-01-20,swab,skin_retroauricular_crease,amplicon,-80C,18.0,29.4,lab_tech_2
+SAMP-007,SUBJ-004,2024-01-22,swab,skin_forearm,metagenomic_dna,-80C,28.0,61.8,lab_tech_2
+SAMP-008,SUBJ-004,2024-01-22,swab,skin_forearm,metagenomic_dna,-80C,24.0,48.5,lab_tech_2
+SAMP-009,SUBJ-005,2024-01-25,swab,skin_retroauricular_crease,metagenomic_dna,-80C,19.0,37.2,lab_tech_2
+SAMP-010,SUBJ-006,2024-01-28,swab,skin_forearm,metagenomic_dna,-80C,31.0,52.1,lab_tech_2
+SAMP-011,SUBJ-007,2024-02-01,swab,skin_forearm,amplicon,-80C,26.0,44.6,lab_tech_2
+SAMP-012,SUBJ-008,2024-02-04,swab,skin_retroauricular_crease,metagenomic_dna,-80C,23.0,58.3,lab_tech_2
+SAMP-013,SUBJ-009,2024-02-08,swab,skin_forearm,metagenomic_dna,-80C,27.0,40.9,lab_tech_2
+SAMP-014,SUBJ-099,2024-02-10,swab,skin_forearm,metagenomic_dna,-80C,20.0,35.0,lab_tech_2
+SAMP-015,SUBJ-010,2024-13-01,swab,skin_retroauricular_crease,metagenomic_dna,-80C,25.0,47.3,lab_tech_2

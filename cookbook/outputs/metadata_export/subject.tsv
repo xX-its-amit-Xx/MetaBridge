@@ -1,0 +1,11 @@
+anonymized	subject_id	study_id	biological_sex	body_site	created_by	updated_by	notes	consent_date	id	age_at_collection	ethnicity	health_status	created_at	updated_at
+True	SUBJ-001	SKIN-MICROBIOME-2024	female	skin_forearm	lab_tech_1			2024-01-10	1	34	White	healthy	2026-06-17 15:45:25.338666	
+True	SUBJ-002	SKIN-MICROBIOME-2024	male	skin_forearm	lab_tech_1			2024-01-12	2	28	Hispanic	healthy	2026-06-17 15:45:25.362937	
+True	SUBJ-003	SKIN-MICROBIOME-2024	female	skin_retroauricular_crease	lab_tech_1			2024-01-15	3	55	Black	diseased	2026-06-17 15:45:25.373311	
+True	SUBJ-004	SKIN-MICROBIOME-2024	male	skin_forearm	lab_tech_1			2024-01-18	4	41	Asian	healthy	2026-06-17 15:45:25.384704	
+True	SUBJ-005	SKIN-MICROBIOME-2024	female	skin_retroauricular_crease	lab_tech_1			2024-01-20	5	62	White	diseased	2026-06-17 15:45:25.395908	
+True	SUBJ-006	SKIN-MICROBIOME-2024	male	skin_forearm	lab_tech_1			2024-01-22	6	33	Hispanic	healthy	2026-06-17 15:45:25.407142	
+True	SUBJ-007	SKIN-MICROBIOME-2024	female	skin_forearm	lab_tech_1			2024-01-25	7	47	White	healthy	2026-06-17 15:45:25.417169	
+True	SUBJ-008	SKIN-MICROBIOME-2024	male	skin_retroauricular_crease	lab_tech_1			2024-01-28	8	29	Asian	healthy	2026-06-17 15:45:25.426934	
+True	SUBJ-009	SKIN-MICROBIOME-2024	female	skin_forearm	lab_tech_1			2024-02-01	9	38	Black	diseased	2026-06-17 15:45:25.438910	
+True	SUBJ-010	SKIN-MICROBIOME-2024	male	skin_retroauricular_crease	lab_tech_1			2024-02-05	10	52	White	healthy	2026-06-17 15:45:25.449125	

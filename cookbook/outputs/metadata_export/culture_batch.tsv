@@ -1,0 +1,10 @@
+organism_name	id	culture_medium	incubation_temp_c	passage_number	contamination_flag	created_by	updated_by	notes	sample_id	ncbi_taxon_id	batch_id	custom_medium_description	incubation_time_h	culture_date	contamination_notes	created_at	updated_at
+Staphylococcus epidermidis	1	TSB	37.0	0	clean	lab_tech_2			SAMP-001	1282	CB-001		18.0	2024-01-20		2026-06-17 15:45:25.664681	
+Cutibacterium acnes	2	BHI	37.0	0	clean	lab_tech_2			SAMP-002	1743	CB-002		48.0	2024-01-20		2026-06-17 15:45:25.679058	
+Staphylococcus aureus	3	LB	37.0	0	clean	lab_tech_2			SAMP-003	1280	CB-003		16.0	2024-01-22		2026-06-17 15:45:25.689837	
+Staphylococcus epidermidis	4	TSB	37.0	1	clean	lab_tech_2			SAMP-004	1282	CB-004		18.0	2024-01-22		2026-06-17 15:45:25.701379	
+Cutibacterium acnes	5	BHI	37.0	0	clean	lab_tech_2			SAMP-005	1743	CB-005		48.0	2024-01-25		2026-06-17 15:45:25.712670	
+Staphylococcus epidermidis	6	TSB	37.0	0	clean	lab_tech_2			SAMP-006	1282	CB-006		18.0	2024-01-25		2026-06-17 15:45:25.723555	
+Staphylococcus aureus	7	LB	37.0	0	suspected_contamination	lab_tech_2			SAMP-007	1280	CB-007		16.0	2024-01-28	Turbid plate with unusual colony morphology; repeat gram stain pending.	2026-06-17 15:45:25.734853	
+Staphylococcus epidermidis	8	TSB	37.0	0	confirmed_contamination	lab_tech_2			SAMP-008	1282	CB-008		18.0	2024-01-28	16S rRNA sequencing confirms Bacillus subtilis contamination in S. epidermidis culture. Batch discarded.	2026-06-17 15:45:25.745962	
+Staphylococcus epidermidis	9	TSB	37.0	0	clean	lab_tech_2			SAMP-009	1282	CB-009		18.0	2024-02-05		2026-06-17 15:45:25.758955	

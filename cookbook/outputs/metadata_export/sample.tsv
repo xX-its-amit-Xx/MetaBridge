@@ -1,0 +1,16 @@
+collection_method	sample_id	subject_id	sample_type	volume_ul	rin_score	created_by	updated_by	notes	collection_date	id	body_site	storage_condition	concentration_ng_ul	dna_quality_260_280	created_at	updated_at
+swab	SAMP-001	SUBJ-001	metagenomic_dna	25.0		lab_tech_2			2024-01-15	1	skin_forearm	-80C	42.3		2026-06-17 15:45:25.474962	
+swab	SAMP-002	SUBJ-001	amplicon	30.0		lab_tech_2			2024-01-15	2	skin_forearm	-80C	38.1		2026-06-17 15:45:25.490371	
+swab	SAMP-003	SUBJ-002	metagenomic_dna	20.0		lab_tech_2			2024-01-18	3	skin_forearm	-80C	55.7		2026-06-17 15:45:25.501816	
+biopsy	SAMP-004	SUBJ-002	genomic_dna	15.0		lab_tech_2			2024-01-18	4	skin_forearm	-80C	71.2		2026-06-17 15:45:25.513602	
+swab	SAMP-005	SUBJ-003	metagenomic_dna	22.0		lab_tech_2			2024-01-20	5	skin_retroauricular_crease	-80C	33.9		2026-06-17 15:45:25.524947	
+swab	SAMP-006	SUBJ-003	amplicon	18.0		lab_tech_2			2024-01-20	6	skin_retroauricular_crease	-80C	29.4		2026-06-17 15:45:25.535803	
+swab	SAMP-007	SUBJ-004	metagenomic_dna	28.0		lab_tech_2			2024-01-22	7	skin_forearm	-80C	61.8		2026-06-17 15:45:25.547557	
+swab	SAMP-008	SUBJ-004	metagenomic_dna	24.0		lab_tech_2			2024-01-22	8	skin_forearm	-80C	48.5		2026-06-17 15:45:25.558661	
+swab	SAMP-009	SUBJ-005	metagenomic_dna	19.0		lab_tech_2			2024-01-25	9	skin_retroauricular_crease	-80C	37.2		2026-06-17 15:45:25.571332	
+swab	SAMP-010	SUBJ-006	metagenomic_dna	31.0		lab_tech_2			2024-01-28	10	skin_forearm	-80C	52.1		2026-06-17 15:45:25.582342	
+swab	SAMP-011	SUBJ-007	amplicon	26.0		lab_tech_2			2024-02-01	11	skin_forearm	-80C	44.6		2026-06-17 15:45:25.593811	
+swab	SAMP-012	SUBJ-008	metagenomic_dna	23.0		lab_tech_2			2024-02-04	12	skin_retroauricular_crease	-80C	58.3		2026-06-17 15:45:25.606413	
+swab	SAMP-013	SUBJ-009	metagenomic_dna	27.0		lab_tech_2			2024-02-08	13	skin_forearm	-80C	40.9		2026-06-17 15:45:25.618302	
+swab	SAMP-014	SUBJ-099	metagenomic_dna	20.0		lab_tech_2			2024-02-10	14	skin_forearm	-80C	35.0		2026-06-17 15:45:25.630926	
+swab	SAMP-015	SUBJ-010	metagenomic_dna	25.0		lab_tech_2			2024-13-01	15	skin_retroauricular_crease	-80C	47.3		2026-06-17 15:45:25.643242	

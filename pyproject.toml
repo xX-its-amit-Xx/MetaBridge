@@ -1,0 +1,66 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "metabridge"
+version = "0.1.0"
+description = "Lightweight metadata-management layer connecting wet-lab and dry-lab workflows"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Amit Shenoy", email = "shenoy.am@husky.neu.edu" }]
+keywords = ["bioinformatics", "metadata", "LIMS", "provenance", "FAIR"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "pydantic>=2.0",
+  "sqlmodel>=0.0.18",
+  "networkx>=3.0",
+  "typer>=0.9",
+  "rich>=13.0",
+  "pandas>=2.0",
+  "openpyxl>=3.1",
+  "pyarrow>=12.0",
+  "streamlit>=1.30",
+  "matplotlib>=3.7",
+  "mcp>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+  "pytest-cov",
+  "ruff>=0.4",
+  "mypy>=1.8",
+  "hatchling",
+]
+
+[project.scripts]
+metabridge = "metabridge.cli.main:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/metabridge"]
+
+[tool.ruff]
+src = ["src"]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"

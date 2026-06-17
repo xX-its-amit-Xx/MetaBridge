@@ -1,0 +1,9 @@
+library_id,sample_id,batch_id,library_type,library_source,library_strategy,library_prep_kit,insert_size_bp,barcode_sequence,quantification_method,concentration_nm,prepared_date,created_by
+LIB-001,SAMP-001,CB-001,metagenomics_shotgun,METAGENOMIC,WGS,Nextera XT,350,ATCACG+CGATGT,Qubit,4.2,2024-02-01,lab_tech_3
+LIB-002,,CB-002,amplicon_16s,METAGENOMIC,AMPLICON,NEBNext Ultra II,250,CGATGT+ATCACG,Qubit,3.8,2024-02-01,lab_tech_3
+LIB-003,,CB-003,metagenomics_shotgun,METAGENOMIC,WGS,Nextera XT,350,TTAGGC+GCCTAA,Qubit,5.1,2024-02-04,lab_tech_3
+LIB-004,,CB-004,metagenomics_shotgun,METAGENOMIC,WGS,Nextera XT,350,TGACCA+TGGTCA,Qubit,4.5,2024-02-04,lab_tech_3
+LIB-005,,CB-005,amplicon_16s,METAGENOMIC,AMPLICON,NEBNext Ultra II,250,ACAGTG+CACTGT,Qubit,3.9,2024-02-08,lab_tech_3
+LIB-006,,CB-006,metagenomics_shotgun,METAGENOMIC,WGS,Nextera XT,350,GCCAAT+ATTGGC,Qubit,4.8,2024-02-08,lab_tech_3
+LIB-007,SAMP-012,CB-009,metagenomics_shotgun,METAGENOMIC,WGS,Nextera XT,350,CAGATC+GATCTG,Qubit,4.0,2024-02-12,lab_tech_3
+LIB-008,,,metagenomics_shotgun,METAGENOMIC,WGS,Nextera XT,350,ACTTGA+TCAAGT,Qubit,3.5,2024-02-12,lab_tech_3

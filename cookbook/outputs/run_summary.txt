@@ -1,0 +1,30 @@
+MetaBridge Cookbook Run Summary
+========================================
+
+Ingestion Results
+--------------------
+  Subjects:        10 ingested, 2 failed
+  Samples:         15 ingested, 0 failed
+  Culture batches: 9 ingested, 1 failed
+  Libraries:       7 ingested, 1 failed
+
+Contamination
+--------------------
+  Contaminated culture batches: 2
+
+Provenance Graph
+--------------------
+  Nodes: 43
+  Edges: 39
+
+Export Files
+--------------------
+  D:\Users\ashenoy00000\.windsurf\MetaBridge\cookbook\outputs\metadata_export\subject.tsv
+  D:\Users\ashenoy00000\.windsurf\MetaBridge\cookbook\outputs\metadata_export\sample.tsv
+  D:\Users\ashenoy00000\.windsurf\MetaBridge\cookbook\outputs\metadata_export\culture_batch.tsv
+  D:\Users\ashenoy00000\.windsurf\MetaBridge\cookbook\outputs\metadata_export\library.tsv
+  D:\Users\ashenoy00000\.windsurf\MetaBridge\cookbook\outputs\metadata_export\sequencing_run.tsv
+  D:\Users\ashenoy00000\.windsurf\MetaBridge\cookbook\outputs\metadata_export\analysis_result.tsv
+
+Database:          D:\Users\ashenoy00000\.windsurf\MetaBridge\cookbook\outputs\metabridge.db
+Validation report: D:\Users\ashenoy00000\.windsurf\MetaBridge\cookbook\outputs\validation_report.txt

@@ -1,0 +1,29 @@
+ValidationReport for subject
+  Total:  12
+  Passed: 10 (83.3%)
+  Failed: 2
+
+Failures:
+  Row 10 (id=SUBJ-011): body_site: Value error, body_site 'left_arm' is not in the allowed vocabulary. Allowed: ['gut_stool', 'nasal', 'oral_saliva', 'oral_tongue', 'other', 'skin_alar_crease', 'skin_antecubital_fossa', 'skin_dorsal_forearm', 'skin_forearm', 'skin_forehead', 'skin_glabella', 'skin_nares', 'skin_retroauricular_crease', 'vaginal']
+  Row 11 (id=SUBJ-012): consent_date: Value error, consent_date must be YYYY-MM-DD, got: 'March 1 2024'
+
+ValidationReport for sample
+  Total:  15
+  Passed: 15 (100.0%)
+  Failed: 0
+
+ValidationReport for culture_batch
+  Total:  10
+  Passed: 9 (90.0%)
+  Failed: 1
+
+Failures:
+  Row 9 (id=CB-010): (root): Value error, contamination_notes is required when contamination_flag is 'confirmed_contamination'.
+
+ValidationReport for library
+  Total:  8
+  Passed: 7 (87.5%)
+  Failed: 1
+
+Failures:
+  Row 7 (id=LIB-008): (root): Value error, Library must have at least one of sample_id or batch_id.

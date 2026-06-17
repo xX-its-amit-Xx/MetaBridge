@@ -1,0 +1,13 @@
+subject_id,study_id,consent_date,anonymized,age_at_collection,biological_sex,ethnicity,body_site,health_status,created_by
+SUBJ-001,SKIN-MICROBIOME-2024,2024-01-10,true,34,female,White,skin_forearm,healthy,lab_tech_1
+SUBJ-002,SKIN-MICROBIOME-2024,2024-01-12,true,28,male,Hispanic,skin_forearm,healthy,lab_tech_1
+SUBJ-003,SKIN-MICROBIOME-2024,2024-01-15,true,55,female,Black,skin_retroauricular_crease,diseased,lab_tech_1
+SUBJ-004,SKIN-MICROBIOME-2024,2024-01-18,true,41,male,Asian,skin_forearm,healthy,lab_tech_1
+SUBJ-005,SKIN-MICROBIOME-2024,2024-01-20,true,62,female,White,skin_retroauricular_crease,diseased,lab_tech_1
+SUBJ-006,SKIN-MICROBIOME-2024,2024-01-22,true,33,male,Hispanic,skin_forearm,healthy,lab_tech_1
+SUBJ-007,SKIN-MICROBIOME-2024,2024-01-25,true,47,female,White,skin_forearm,healthy,lab_tech_1
+SUBJ-008,SKIN-MICROBIOME-2024,2024-01-28,true,29,male,Asian,skin_retroauricular_crease,healthy,lab_tech_1
+SUBJ-009,SKIN-MICROBIOME-2024,2024-02-01,true,38,female,Black,skin_forearm,diseased,lab_tech_1
+SUBJ-010,SKIN-MICROBIOME-2024,2024-02-05,true,52,male,White,skin_retroauricular_crease,healthy,lab_tech_1
+SUBJ-011,SKIN-MICROBIOME-2024,2024-02-08,true,31,female,Hispanic,Left arm,healthy,lab_tech_1
+SUBJ-012,SKIN-MICROBIOME-2024,March 1 2024,true,44,male,Asian,skin_forearm,healthy,lab_tech_1

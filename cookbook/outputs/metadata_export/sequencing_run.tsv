@@ -1,0 +1,2 @@
+run_date	run_id	platform	flowcell_id	total_reads	run_folder	created_by	updated_by	notes	id	instrument_model	library_ids_json	read_length	q30_percent	samplesheet_path	created_at	updated_at	library_ids
+2024-03-15	RUN-2024-001	illumina	H5WNKDSX5	300000000		cookbook_run			1	NovaSeq 6000	"[""LIB-001"", ""LIB-002"", ""LIB-003"", ""LIB-004"", ""LIB-005"", ""LIB-006""]"	2x150bp	94.2		2026-06-17 15:45:25.872021		['LIB-001', 'LIB-002', 'LIB-003', 'LIB-004', 'LIB-005', 'LIB-006']
